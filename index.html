@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoshuai Wang</title>
+<meta name="description" content="Xiaoshuai Wang — reinforcement learning theory, bilevel optimization, and sequential decision-making.">
+<style>
+  :root {
+    --ink: #1f2328;
+    --muted: #59636e;
+    --accent: #1f3864;
+    --rule: #d8dee4;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  header h1 {
+    font-size: 2.2rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    margin: 0 0 4px;
+  }
+  header .role { color: var(--muted); margin: 0 0 14px; }
+  nav.links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.95rem; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover, a:focus { border-bottom-color: var(--accent); }
+  h2 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 40px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 12px; }
+  .paper { margin: 0 0 8px; }
+  .paper .title { font-weight: 600; }
+  .paper .meta { color: var(--muted); font-size: 0.95rem; }
+  .paper .status { font-size: 0.95rem; }
+  .paper .summary { margin-top: 8px; font-size: 0.97rem; }
+  .entry { margin: 0 0 14px; }
+  .entry .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .entry .head strong { font-weight: 600; }
+  .entry .when { color: var(--muted); font-size: 0.95rem; white-space: nowrap; }
+  .entry .sub { color: var(--muted); font-style: italic; font-size: 0.97rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    main { padding-top: 36px; }
+    header h1 { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Xiaoshuai Wang</h1>
+    <p class="role">M.S. student in Applied Data Science, University of Chicago</p>
+    <nav class="links" aria-label="Contact and documents">
+      <a href="mailto:xiaoshuaiw@uchicago.edu">xiaoshuaiw@uchicago.edu</a>
+      <a href="cv.pdf">CV (PDF)</a>
+      <a href="https://github.com/Xiaoshuaiw-eng">GitHub</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I am a master's student in Applied Data Science at the University of Chicago. I work on reinforcement learning theory with Prof. Yifan Hu (Rutgers University), and I am a research assistant to Prof. Dacheng Xiu at Chicago Booth. Before Chicago, I studied Data Science and Big Data Technologies at Nankai University.</p>
+    <p>My research interests are reinforcement learning and sequential decision-making under uncertainty, with an emphasis on their optimization and statistical foundations. I am especially interested in bilevel and game-theoretic settings, where one agent designs incentives for another agent that is still learning.</p>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <div class="paper">
+      <div class="title">Single-Loop, Single-Trajectory Bilevel Reinforcement Learning with an Entropy-Regularized Follower: A Clean O(&epsilon;<sup>&minus;4</sup>) Sample Complexity</div>
+      <div class="meta"><strong>Xiaoshuai Wang</strong>, Zhichun Yang, Ruoxiao Tang and Yifan Hu</div>
+      <div class="status">Manuscript, 2026. arXiv preprint forthcoming (December 2026).</div>
+      <p class="summary">We study bilevel reinforcement learning in which a leader tunes the reward parameters of an entropy-regularized MDP and a follower learns its policy by policy mirror descent. We give an algorithm that is single-loop, single-trajectory and single-time-scale: each transition of one on-policy trajectory updates the leader, the policy, a TD critic and a TD estimate of the reward gradient of Q exactly once, with no inner loop, batch, rollout or restart. We prove that it reaches an &epsilon;-stationary point within O(&epsilon;<sup>&minus;4</sup>) transitions, with no log(1/&epsilon;) factor. We also show that when the leader's objective is its own payoff along the follower's behavior, the leader can learn from the follower's states and actions alone.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="head"><strong>Research project with Prof. Yifan Hu</strong><span class="when">Dec 2025 &ndash; present</span></div>
+      <div class="sub">Department of Statistics, Rutgers University</div>
+      <p>Single-loop, single-trajectory bilevel reinforcement learning (manuscript above).</p>
+    </div>
+    <div class="entry">
+      <div class="head"><strong>Research Assistant to Prof. Dacheng Xiu</strong><span class="when">Nov 2025 &ndash; present</span></div>
+      <div class="sub">University of Chicago Booth School of Business</div>
+      <p>Point-in-time financial statement data for SIGNUM, the group's platform for LLM-agent factor discovery (Oct 2026 &ndash; present); linking the MSCI Barra US equity model to NYSE TAQ trade data for intraday asset-pricing research (Nov 2025 &ndash; Jun 2026).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="head"><strong>University of Chicago</strong><span class="when">Sep 2025 &ndash; Dec 2026 (expected)</span></div>
+      <div class="sub">M.S. in Applied Data Science</div>
+    </div>
+    <div class="entry">
+      <div class="head"><strong>Nankai University</strong><span class="when">Sep 2021 &ndash; Jul 2025</span></div>
+      <div class="sub">B.S. in Data Science and Big Data Technologies, School of Statistics and Data Science</div>
+    </div>
+  </section>
+
+  <footer>Last updated: November 2026</footer>
+</main>
+</body>
+</html>

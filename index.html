@@ -49,7 +49,9 @@
   .paper .title { font-weight: 600; }
   .paper .meta { color: var(--muted); font-size: 0.95rem; }
   .paper .status { font-size: 0.95rem; }
-  .paper .summary { margin-top: 8px; font-size: 0.97rem; }
+  .paper .summary { margin: 8px 0 4px; font-size: 0.97rem; }
+  .paper .plinks { font-size: 0.95rem; }
+  .paper .soon { color: var(--muted); }
   .entry { margin: 0 0 14px; }
   .entry .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .entry .head strong { font-weight: 600; }
@@ -76,8 +78,7 @@
 
   <section>
     <h2>About</h2>
-    <p>I am a master's student in Applied Data Science at the University of Chicago. I work on reinforcement learning theory with Prof. Yifan Hu (Rutgers University), and I am a research assistant to Prof. Dacheng Xiu at Chicago Booth. Before Chicago, I studied Data Science and Big Data Technologies at Nankai University.</p>
-    <p>My research interests are reinforcement learning and sequential decision-making under uncertainty, with an emphasis on their optimization and statistical foundations. I am especially interested in bilevel and game-theoretic settings, where one agent designs incentives for another agent that is still learning.</p>
+    <p>I am a master's student in Applied Data Science at the University of Chicago. My research interests are reinforcement learning and sequential decision-making under uncertainty, especially bilevel and game-theoretic settings in which one agent designs incentives for another agent that is still learning.</p>
   </section>
 
   <section>
@@ -86,21 +87,20 @@
       <div class="title">Single-Loop, Single-Trajectory Bilevel Reinforcement Learning with an Entropy-Regularized Follower: A Clean O(&epsilon;<sup>&minus;4</sup>) Sample Complexity</div>
       <div class="meta"><strong>Xiaoshuai Wang</strong>, Zhichun Yang, Ruoxiao Tang and Yifan Hu</div>
       <div class="status">Manuscript in preparation; to be submitted to ICML 2027.</div>
-      <p class="summary">We study bilevel reinforcement learning in which a leader tunes the reward parameters of an entropy-regularized MDP and a follower learns its policy by policy mirror descent. We give an algorithm that is single-loop, single-trajectory and single-time-scale: each transition of one on-policy trajectory updates the leader, the policy, a TD critic and a TD estimate of the reward gradient of Q exactly once, with no inner loop, batch, rollout or restart. We prove that it reaches an &epsilon;-stationary point within O(&epsilon;<sup>&minus;4</sup>) transitions, with no log(1/&epsilon;) factor. We also show that when the leader's objective is its own payoff along the follower's behavior, the leader can learn from the follower's states and actions alone.</p>
+      <p class="summary">A single-loop algorithm for bilevel reinforcement learning that runs on a single trajectory, in which a leader tunes the rewards of a follower that is itself learning.</p>
+      <div class="plinks"><span class="soon">Introductory slides (coming soon)</span></div>
     </div>
   </section>
 
   <section>
     <h2>Experience</h2>
     <div class="entry">
-      <div class="head"><strong>Research project with Prof. Yifan Hu</strong><span class="when">Dec 2025 &ndash; present</span></div>
+      <div class="head"><strong>Research Assistant to Prof. Yifan Hu</strong><span class="when">Dec 2025 &ndash; present</span></div>
       <div class="sub">Department of Statistics, Rutgers University</div>
-      <p>Single-loop, single-trajectory bilevel reinforcement learning (manuscript above).</p>
     </div>
     <div class="entry">
       <div class="head"><strong>Research Assistant to Prof. Dacheng Xiu</strong><span class="when">Nov 2025 &ndash; present</span></div>
       <div class="sub">University of Chicago Booth School of Business</div>
-      <p>Point-in-time financial statement data for SIGNUM, the group's platform for LLM-agent factor discovery (Oct 2026 &ndash; present); linking the MSCI Barra US equity model to NYSE TAQ trade data for intraday asset-pricing research (Nov 2025 &ndash; Jun 2026).</p>
     </div>
   </section>
 
